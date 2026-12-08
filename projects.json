@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:22:32.602931+00:00",
+  "generatedAt": "2026-12-08T07:40:52.194867+00:00",
   "projects": [
     {
       "id": "jstar269/hst-decomp",
@@ -5020,6 +5020,195 @@
         "merged": false
       },
       "evidenceReviewedAt": "2026-12-08T05:16:22.414693+00:00"
+    },
+    {
+      "id": "dguillot-gh/kh-bbs-recomp",
+      "repo": "dguillot-gh/kh-bbs-recomp",
+      "name": "Kingdom Hearts Birth by Sleep recomp",
+      "kind": "static-recomp-port",
+      "platforms": [
+        "PSP"
+      ],
+      "hostPlatforms": [
+        "Windows"
+      ],
+      "group": "field",
+      "priority": 99,
+      "why": "A psprecomp-based port of a demanding 3D action game; a comparison point for renderer and performance work.",
+      "verifiedAt": "2026-12-08T07:40:52.194867+00:00",
+      "verificationUrl": "https://api.github.com/repos/dguillot-gh/kh-bbs-recomp",
+      "license": {
+        "label": "No licence file detected",
+        "status": "review",
+        "note": "No licence was reported by GitHub; all rights may be reserved. Read only.",
+        "evidenceUrl": "https://github.com/dguillot-gh/kh-bbs-recomp"
+      },
+      "aiPolicy": null,
+      "relationships": [
+        {
+          "label": "Tested with BaiserPortableRenderer (per that project's README)",
+          "status": "confirmed",
+          "evidenceUrl": "https://github.com/vVKamiVv/BaiserPortableRenderer/blob/main/README.md",
+          "targetRepo": "vVKamiVv/BaiserPortableRenderer"
+        }
+      ],
+      "metadata": {
+        "stars": 3,
+        "createdAt": "2026-11-16T20:36:47Z",
+        "pushedAt": "2026-11-20T16:25:52Z",
+        "description": "",
+        "archived": false,
+        "defaultBranch": "master",
+        "observedAt": "2026-12-08T07:40:52.194867+00:00",
+        "sourceUrl": "https://api.github.com/repos/dguillot-gh/kh-bbs-recomp"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T07:40:52.194867+00:00"
+    },
+    {
+      "id": "pateeerq/freedomuniterecomp",
+      "repo": "PateeerQ/FreedomUniteRecomp",
+      "name": "FreedomUniteRecomp",
+      "kind": "static-recomp-port",
+      "platforms": [
+        "PSP"
+      ],
+      "hostPlatforms": [
+        "Windows",
+        "Android"
+      ],
+      "group": "field",
+      "priority": 99,
+      "why": "A PSP port that targets Android and cross-platform multiplayer; direct comparison for Android packaging, touch input and networking.",
+      "verifiedAt": "2026-12-08T07:40:52.194867+00:00",
+      "verificationUrl": "https://api.github.com/repos/PateeerQ/FreedomUniteRecomp",
+      "license": {
+        "label": "GPL-3.0",
+        "status": "compatible",
+        "note": "GitHub-reported licence; the project's own licence file is the authority.",
+        "evidenceUrl": "https://github.com/PateeerQ/FreedomUniteRecomp"
+      },
+      "aiPolicy": null,
+      "relationships": [
+        {
+          "label": "Tested with BaiserPortableRenderer (per that project's README)",
+          "status": "confirmed",
+          "evidenceUrl": "https://github.com/vVKamiVv/BaiserPortableRenderer/blob/main/README.md",
+          "targetRepo": "vVKamiVv/BaiserPortableRenderer"
+        }
+      ],
+      "metadata": {
+        "stars": 80,
+        "createdAt": "2026-10-24T03:02:22Z",
+        "pushedAt": "2026-12-04T04:16:48Z",
+        "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
+        "archived": false,
+        "defaultBranch": "main",
+        "observedAt": "2026-12-08T07:40:52.194867+00:00",
+        "sourceUrl": "https://api.github.com/repos/PateeerQ/FreedomUniteRecomp"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T07:40:52.194867+00:00"
+    },
+    {
+      "id": "amritadyne/gallian-chronicles",
+      "repo": "amritadyne/gallian-chronicles",
+      "name": "gallian-chronicles",
+      "kind": "static-recomp-port",
+      "platforms": [
+        "PSP"
+      ],
+      "hostPlatforms": [
+        "Windows"
+      ],
+      "group": "field",
+      "priority": 99,
+      "why": "Two titles from one codebase (Valkyria Chronicles II and III) show how a port shares runtime work across related games.",
+      "verifiedAt": "2026-12-08T07:40:52.194867+00:00",
+      "verificationUrl": "https://api.github.com/repos/amritadyne/gallian-chronicles",
+      "license": {
+        "label": "MIT",
+        "status": "compatible",
+        "note": "GitHub-reported licence; the project's own licence file is the authority.",
+        "evidenceUrl": "https://github.com/amritadyne/gallian-chronicles"
+      },
+      "aiPolicy": null,
+      "relationships": [
+        {
+          "label": "Tested with BaiserPortableRenderer (per that project's README)",
+          "status": "confirmed",
+          "evidenceUrl": "https://github.com/vVKamiVv/BaiserPortableRenderer/blob/main/README.md",
+          "targetRepo": "vVKamiVv/BaiserPortableRenderer"
+        }
+      ],
+      "metadata": {
+        "stars": 37,
+        "createdAt": "2026-11-16T19:44:09Z",
+        "pushedAt": "2026-12-06T13:06:36Z",
+        "description": "Native Windows ports of Valkyria Chronicles II and III (PSP) - bring your own disc images",
+        "archived": false,
+        "defaultBranch": "main",
+        "observedAt": "2026-12-08T07:40:52.194867+00:00",
+        "sourceUrl": "https://api.github.com/repos/amritadyne/gallian-chronicles"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T07:40:52.194867+00:00"
+    },
+    {
+      "id": "zmbkilla/psp2i_recomp",
+      "repo": "zmbkilla/PSP2I_Recomp",
+      "name": "PSP2I_Recomp",
+      "kind": "static-recomp-port",
+      "platforms": [
+        "PSP"
+      ],
+      "hostPlatforms": [
+        "Windows"
+      ],
+      "group": "field",
+      "priority": 99,
+      "why": "A psprecomp-based port with Direct3D 11 and OpenGL renderers of its own; useful for comparing renderer designs.",
+      "verifiedAt": "2026-12-08T07:40:52.194867+00:00",
+      "verificationUrl": "https://api.github.com/repos/zmbkilla/PSP2I_Recomp",
+      "license": {
+        "label": "MIT",
+        "status": "compatible",
+        "note": "GitHub-reported licence; the project's own licence file is the authority.",
+        "evidenceUrl": "https://github.com/zmbkilla/PSP2I_Recomp"
+      },
+      "aiPolicy": null,
+      "relationships": [
+        {
+          "label": "Tested with BaiserPortableRenderer (per that project's README)",
+          "status": "confirmed",
+          "evidenceUrl": "https://github.com/vVKamiVv/BaiserPortableRenderer/blob/main/README.md",
+          "targetRepo": "vVKamiVv/BaiserPortableRenderer"
+        }
+      ],
+      "metadata": {
+        "stars": 32,
+        "createdAt": "2026-10-05T06:52:10Z",
+        "pushedAt": "2026-12-06T16:52:45Z",
+        "description": "Recomp for Phantasy star portable 2 infinity",
+        "archived": false,
+        "defaultBranch": "master",
+        "observedAt": "2026-12-08T07:40:52.194867+00:00",
+        "sourceUrl": "https://api.github.com/repos/zmbkilla/PSP2I_Recomp"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T07:40:52.194867+00:00"
     }
   ],
   "techniques": [

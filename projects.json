@@ -686,6 +686,160 @@
       "evidenceReviewedAt": "2026-12-08T05:02:07.152701+00:00"
     },
     {
+      "id": "adamfull/psprecore",
+      "repo": "AdamFull/psprecore",
+      "name": "psprecore",
+      "kind": "static-recompiler-and-runtime",
+      "platforms": [
+        "PSP",
+        "Android"
+      ],
+      "hostPlatforms": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "group": "field",
+      "priority": 97,
+      "why": "A general PSP static recompiler and runtime for Windows, Linux and Android is a close comparison for HLE, GE-on-Vulkan rendering, audio and video, and per-game repositories.",
+      "verifiedAt": "2026-12-08T06:21:22+00:00",
+      "verificationUrl": "https://api.github.com/repos/AdamFull/psprecore",
+      "license": {
+        "label": "MIT",
+        "status": "compatible",
+        "evidenceUrl": "https://github.com/AdamFull/psprecore/blob/master/LICENSE",
+        "note": "GitHub API classification and LICENSE file; inspect component-specific notices before code reuse."
+      },
+      "aiPolicy": null,
+      "relationships": [],
+      "metadata": {
+        "stars": 1,
+        "createdAt": "2026-10-14T19:24:55Z",
+        "pushedAt": "2026-10-15T20:59:38Z",
+        "description": null,
+        "archived": false,
+        "defaultBranch": "master",
+        "observedAt": "2026-12-08T06:21:22+00:00",
+        "sourceUrl": "https://api.github.com/repos/AdamFull/psprecore"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T06:21:22+00:00",
+      "scopeNote": "README describes the recompiler, runtime and front end; game repositories add it as a git submodule. Capabilities are the project's own description, not independently reproduced.",
+      "scopeEvidenceUrl": "https://github.com/AdamFull/psprecore/blob/master/README.md#L3-L9"
+    },
+    {
+      "id": "james2doyle/psprecore",
+      "repo": "james2doyle/psprecore",
+      "name": "psprecore (james2doyle fork)",
+      "kind": "static-recompiler-and-runtime-fork",
+      "platforms": [
+        "PSP",
+        "Android"
+      ],
+      "hostPlatforms": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "group": "field",
+      "priority": 90,
+      "why": "Its November 2026 runtime commits add PSMF/MPEG movie playback, a host-font substitute for sceLibFont and Bezier/spline patch tessellation, all relevant PSP runtime areas.",
+      "verifiedAt": "2026-12-08T06:21:22+00:00",
+      "verificationUrl": "https://api.github.com/repos/james2doyle/psprecore",
+      "license": {
+        "label": "MIT",
+        "status": "compatible",
+        "evidenceUrl": "https://github.com/james2doyle/psprecore/blob/master/LICENSE",
+        "note": "GitHub API classification and LICENSE file; inspect component-specific notices before code reuse."
+      },
+      "aiPolicy": null,
+      "relationships": [
+        {
+          "label": "Fork of AdamFull/psprecore (six commits ahead of upstream when checked)",
+          "status": "confirmed",
+          "evidenceUrl": "https://github.com/AdamFull/psprecore/compare/master...james2doyle:psprecore:master",
+          "detail": "Commits of 2026-11-07/08: scePsmf + sceMpeg movie playback, sceLibFont host font, GE Bezier/spline tessellation, ThreadMan and display HLE gaps.",
+          "targetRepo": "AdamFull/psprecore",
+          "additionalEvidenceUrls": [
+            "https://api.github.com/repos/james2doyle/psprecore"
+          ]
+        }
+      ],
+      "metadata": {
+        "stars": 0,
+        "createdAt": "2026-11-07T22:11:28Z",
+        "pushedAt": "2026-11-08T06:36:37Z",
+        "description": null,
+        "archived": false,
+        "defaultBranch": "master",
+        "observedAt": "2026-12-08T06:21:22+00:00",
+        "sourceUrl": "https://api.github.com/repos/james2doyle/psprecore"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T06:21:22+00:00"
+    },
+    {
+      "id": "adamfull/ff7ccrecomp",
+      "repo": "AdamFull/ff7ccrecomp",
+      "name": "FF7CCRECOMP",
+      "kind": "static-recomp-port",
+      "platforms": [
+        "PSP",
+        "Android"
+      ],
+      "hostPlatforms": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "group": "field",
+      "priority": 94,
+      "why": "A Crisis Core port on psprecore shows how a per-game repository builds on a shared PSP recompiler and runtime, including Android and movie conversion.",
+      "verifiedAt": "2026-12-08T06:21:22+00:00",
+      "verificationUrl": "https://api.github.com/repos/AdamFull/ff7ccrecomp",
+      "license": {
+        "label": "MIT",
+        "status": "compatible",
+        "evidenceUrl": "https://github.com/AdamFull/ff7ccrecomp/blob/master/LICENSE",
+        "note": "GitHub API classification and LICENSE file; inspect component-specific notices before code reuse."
+      },
+      "aiPolicy": null,
+      "relationships": [
+        {
+          "label": "Uses psprecore as a git submodule",
+          "status": "confirmed",
+          "evidenceUrl": "https://github.com/AdamFull/ff7ccrecomp/blob/master/.gitmodules",
+          "targetRepo": "AdamFull/psprecore",
+          "additionalEvidenceUrls": [
+            "https://github.com/AdamFull/ff7ccrecomp/blob/master/README.md#L29"
+          ]
+        }
+      ],
+      "metadata": {
+        "stars": 1,
+        "createdAt": "2026-10-14T19:27:57Z",
+        "pushedAt": "2026-10-20T18:52:10Z",
+        "description": null,
+        "archived": false,
+        "defaultBranch": "master",
+        "observedAt": "2026-12-08T06:21:22+00:00",
+        "sourceUrl": "https://api.github.com/repos/AdamFull/ff7ccrecomp"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T06:21:22+00:00",
+      "scopeNote": "README describes a native PC (Windows/Linux) and Android port by static recompilation and progressive decompilation; no game code or assets are included. Not independently reproduced.",
+      "scopeEvidenceUrl": "https://github.com/AdamFull/ff7ccrecomp/blob/master/README.md#L3-L7"
+    },
+    {
       "id": "pspdev/pspsdk",
       "repo": "pspdev/pspsdk",
       "name": "PSPSDK",

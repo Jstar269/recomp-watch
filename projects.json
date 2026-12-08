@@ -5209,6 +5209,47 @@
         "merged": true
       },
       "evidenceReviewedAt": "2026-12-08T07:40:52.194867+00:00"
+    },
+    {
+      "id": "vornoff/neogeo-launcher",
+      "repo": "vornoff/neogeo-launcher",
+      "name": "Neo Geo Launcher",
+      "kind": "static-recompiler-and-runtime",
+      "platforms": [
+        "Neo Geo"
+      ],
+      "hostPlatforms": [
+        "Windows",
+        "Linux"
+      ],
+      "group": "field",
+      "priority": 99,
+      "why": "A launcher that recompiles the user's own games on their PC: play starts in an interpreter while translation runs behind, newly reached code is added after a session, and the Windows package bundles its compiler.",
+      "verifiedAt": "2026-12-08T17:19:10.817359+00:00",
+      "verificationUrl": "https://api.github.com/repos/vornoff/neogeo-launcher",
+      "license": {
+        "label": "MIT (licence file)",
+        "status": "compatible",
+        "note": "GitHub reports no recognised licence; the repository's LICENSE file carries the MIT text. The project's own licence file is the authority.",
+        "evidenceUrl": "https://github.com/vornoff/neogeo-launcher/blob/HEAD/LICENSE"
+      },
+      "aiPolicy": null,
+      "relationships": [],
+      "metadata": {
+        "stars": 102,
+        "createdAt": "2026-12-02T14:43:17Z",
+        "pushedAt": "2026-12-07T21:24:30Z",
+        "description": "Runs Neo Geo CD and cartridge games as statically recompiled native code - no emulator, no game data included",
+        "archived": false,
+        "defaultBranch": "main",
+        "observedAt": "2026-12-08T17:19:10.817359+00:00",
+        "sourceUrl": "https://api.github.com/repos/vornoff/neogeo-launcher"
+      },
+      "watch": {
+        "releases": true,
+        "merged": true
+      },
+      "evidenceReviewedAt": "2026-12-08T17:19:10.817359+00:00"
     }
   ],
   "techniques": [
